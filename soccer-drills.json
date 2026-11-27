@@ -1,0 +1,627 @@
+[
+  {
+    "id": "SC-001",
+    "category": "Ball Mastery",
+    "title": "Ready Stance & Quick Feet",
+    "image": "001-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "2 cones",
+    "setup": "Set two cones 6 feet apart on level turf. Player starts centered without a ball.",
+    "steps": [
+      "Set a balanced athletic stance.",
+      "Take quick light steps in place.",
+      "Shuffle to one cone and back to center.",
+      "Repeat to the other side."
+    ],
+    "cues": [
+      "Stay on the balls of the feet",
+      "Soft knees",
+      "Head up",
+      "Do not cross feet"
+    ],
+    "progression": "Add a coach-called left or right direction.",
+    "safety": "Use a dry, level surface and maintain spacing between players."
+  },
+  {
+    "id": "SC-002",
+    "category": "Passing",
+    "title": "Inside-Foot Gate Pass",
+    "image": "002-drill.png",
+    "level": "Foundations",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "1 ball; 2 cones",
+    "setup": "Create a 3-foot gate with two cones. Partners stand 8\u201312 yards apart.",
+    "steps": [
+      "Plant the non-kicking foot toward the target.",
+      "Turn the passing foot outward.",
+      "Pass through the gate with the inside of the foot.",
+      "Receiver cushions the ball and returns it."
+    ],
+    "cues": [
+      "Lock the ankle",
+      "Strike the middle of the ball",
+      "Follow through to partner",
+      "Receive under control"
+    ],
+    "progression": "Narrow the gate or require alternating feet.",
+    "safety": "Use one ball per lane and keep adjacent passing lanes separated."
+  },
+  {
+    "id": "SC-003",
+    "category": "Ball Mastery",
+    "title": "First Touch & Freeze",
+    "image": "003-drill.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "1 ball per pair",
+    "setup": "Partners stand 6\u20138 yards apart with a clear receiving lane.",
+    "steps": [
+      "Partner rolls a controlled pass.",
+      "Receiver cushions with the inside of the foot.",
+      "Stop the ball within one step.",
+      "Freeze balanced, then pass back."
+    ],
+    "cues": [
+      "Move toward the ball",
+      "Soft first touch",
+      "Open the hips",
+      "Ball stays close"
+    ],
+    "progression": "Receive with the far foot and turn into space.",
+    "safety": "Passes stay on the ground and within comfortable reach."
+  },
+  {
+    "id": "SC-004",
+    "category": "Dribbling",
+    "title": "Cone Gate Dribble",
+    "image": "004-drill.png",
+    "level": "Foundations",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "1 ball; 6 cones",
+    "setup": "Build three 3-foot cone gates in a short zigzag route.",
+    "steps": [
+      "Dribble toward the first gate.",
+      "Use small touches to pass through each gate.",
+      "Change direction between gates.",
+      "Finish under control and walk back."
+    ],
+    "cues": [
+      "Ball within one step",
+      "Use both feet",
+      "Look up between touches",
+      "Slow before turning"
+    ],
+    "progression": "Time the route or call a gate color.",
+    "safety": "One player per course; keep adequate stopping space beyond the last gate."
+  },
+  {
+    "id": "SC-005",
+    "category": "Ball Mastery",
+    "title": "Sole Roll Control",
+    "image": "005-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "1 ball; 2 flat markers",
+    "setup": "Place flat markers 4 feet apart with the ball centered.",
+    "steps": [
+      "Place the sole gently on top of the ball.",
+      "Roll the ball sideways toward the other marker.",
+      "Transfer balance and stop the ball.",
+      "Repeat in the opposite direction."
+    ],
+    "cues": [
+      "Knee softly bent",
+      "Light pressure",
+      "Chest up",
+      "Ball under control"
+    ],
+    "progression": "Alternate feet or add a small forward movement.",
+    "safety": "Use flat markers and avoid standing fully on the ball."
+  },
+  {
+    "id": "SC-006",
+    "category": "Dribbling",
+    "title": "Pull-Push Dribble",
+    "image": "006-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "1 ball; open grid",
+    "setup": "Each player has a ball in an 8-by-8-yard space.",
+    "steps": [
+      "Pull the ball back with the sole.",
+      "Open the same foot outward.",
+      "Push forward with the inside of the foot.",
+      "Accelerate two steps and reset."
+    ],
+    "cues": [
+      "Pull close to the body",
+      "Push into reachable space",
+      "Stay balanced",
+      "Practice both feet"
+    ],
+    "progression": "Add a cone defender or alternate directions on a coach cue.",
+    "safety": "Players work in separate grids to prevent collisions."
+  },
+  {
+    "id": "SC-007",
+    "category": "Passing",
+    "title": "Passing Triangle",
+    "image": "007-drill.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "3+",
+    "equipment": "1 ball; 3 cones",
+    "setup": "Set a triangle with cones 8\u201312 yards apart and one player at each cone.",
+    "steps": [
+      "Pass to the next player.",
+      "Follow the pass to that cone.",
+      "Receiver opens the body and takes a controlled touch.",
+      "Continue around the triangle."
+    ],
+    "cues": [
+      "Check shoulder",
+      "Accurate pace",
+      "First touch into space",
+      "Communicate early"
+    ],
+    "progression": "Reverse direction or use two-touch play.",
+    "safety": "Only one ball initially; players watch the moving rotation."
+  },
+  {
+    "id": "SC-008",
+    "category": "Passing",
+    "title": "Wall Pass Return",
+    "image": "008-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "1 ball; rebound wall",
+    "setup": "Use a safe rebound wall with a clear 5-yard area.",
+    "steps": [
+      "Pass to the target on the wall.",
+      "Move into the return path.",
+      "Cushion the rebound with the inside of the foot.",
+      "Reset and repeat with the other foot."
+    ],
+    "cues": [
+      "Pass firmly but controlled",
+      "Stay light on feet",
+      "Receive across the body",
+      "Keep ball close"
+    ],
+    "progression": "Alternate one-touch and two-touch returns.",
+    "safety": "Confirm the wall is approved for ball work and keep others clear of rebounds."
+  },
+  {
+    "id": "SC-009",
+    "category": "First Touch",
+    "title": "Receive Across the Body",
+    "image": "009-drill.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "1 ball; 2 cones",
+    "setup": "Place a receiving gate 4 yards to one side of the receiver.",
+    "steps": [
+      "Partner passes along the ground.",
+      "Receiver checks the shoulder.",
+      "Use the far foot to guide the ball across the body.",
+      "Move through the gate and return the pass."
+    ],
+    "cues": [
+      "Open body early",
+      "Soft far-foot touch",
+      "Touch toward space",
+      "Head up after receiving"
+    ],
+    "progression": "Add light passive pressure from behind.",
+    "safety": "Pressure remains non-contact and the gate lane stays clear."
+  },
+  {
+    "id": "SC-010",
+    "category": "Passing",
+    "title": "Pass & Move Square",
+    "image": "010-drill.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "4+",
+    "equipment": "1 ball; 4 cones",
+    "setup": "Create a 10-by-10-yard square with one player at each corner.",
+    "steps": [
+      "Pass to the next corner.",
+      "Move immediately to the receiving corner.",
+      "Receiver takes a setup touch.",
+      "Continue around the square."
+    ],
+    "cues": [
+      "Pass then move",
+      "Call the receiver name",
+      "Meet the ball",
+      "Quality before speed"
+    ],
+    "progression": "Reverse direction or limit players to two touches.",
+    "safety": "Players move outside the ball path and avoid cutting across the square."
+  },
+  {
+    "id": "SC-011",
+    "category": "Shooting",
+    "title": "Laces Shot to Center",
+    "image": "011-drill.png",
+    "level": "Foundations",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Balls; small goal; center target",
+    "setup": "Set a ball 8\u201312 yards from goal with a large center target.",
+    "steps": [
+      "Approach at a slight angle.",
+      "Plant beside the ball.",
+      "Point the toe down and strike with the laces.",
+      "Finish balanced toward goal."
+    ],
+    "cues": [
+      "Eyes on ball at contact",
+      "Ankle locked",
+      "Chest over ball",
+      "Controlled power"
+    ],
+    "progression": "Move the target or add a short dribble before shooting.",
+    "safety": "One shooter at a time; retrieve balls only after the round stops."
+  },
+  {
+    "id": "SC-012",
+    "category": "Shooting",
+    "title": "Inside-Foot Finish",
+    "image": "012-drill.png",
+    "level": "Foundations",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Balls; small goal; corner target",
+    "setup": "Place a lower-corner target inside a small goal.",
+    "steps": [
+      "Approach under control.",
+      "Plant the support foot toward the corner.",
+      "Use the inside of the foot to guide the ball.",
+      "Follow through toward the target."
+    ],
+    "cues": [
+      "Accuracy before power",
+      "Firm ankle",
+      "Head steady",
+      "Balanced finish"
+    ],
+    "progression": "Alternate corners or finish with the weaker foot.",
+    "safety": "Ensure the goal is anchored and the shooting lane is clear."
+  },
+  {
+    "id": "SC-013",
+    "category": "Shooting",
+    "title": "Dribble Then Shoot",
+    "image": "013-drill.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Balls; cone; goal",
+    "setup": "Place one cone 10 yards from goal and a start cone 8 yards behind it.",
+    "steps": [
+      "Dribble toward the cone.",
+      "Use a controlled touch around it.",
+      "Set the ball out of the feet.",
+      "Shoot before the next touch becomes too long."
+    ],
+    "cues": [
+      "Change pace after cone",
+      "Final touch sets shot",
+      "Head up",
+      "Land balanced"
+    ],
+    "progression": "Add a passive defender or require the weaker foot.",
+    "safety": "Players wait behind the start cone and shoot only after the goal area clears."
+  },
+  {
+    "id": "SC-014",
+    "category": "Shooting",
+    "title": "Two-Corner Finishing",
+    "image": "014-drill.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "2+",
+    "equipment": "Balls; goal; 2 targets",
+    "setup": "Mark both bottom corners of the goal. Coach stands outside the shooting lane.",
+    "steps": [
+      "Coach points to a corner.",
+      "Player takes a setup touch.",
+      "Finish toward the called target.",
+      "Recover the ball after the round."
+    ],
+    "cues": [
+      "See the cue early",
+      "Adjust plant foot",
+      "Pass the ball into the corner",
+      "Stay composed"
+    ],
+    "progression": "Call the corner later or vary the service angle.",
+    "safety": "Coach remains outside the ball path; anchored goal required."
+  },
+  {
+    "id": "SC-015",
+    "category": "Shooting",
+    "title": "One-Touch Finish",
+    "image": "015-drill.png",
+    "level": "Academy",
+    "duration": 8,
+    "players": "2+",
+    "equipment": "Balls; small goal",
+    "setup": "Passer stands 6\u201310 yards to the side of the finisher.",
+    "steps": [
+      "Pass a controlled ball across the finisher.",
+      "Finisher adjusts feet early.",
+      "Strike first time with the inside or laces.",
+      "Rotate roles after the set."
+    ],
+    "cues": [
+      "Arrive, do not wait",
+      "Plant beside ball",
+      "Guide the finish",
+      "Quality service"
+    ],
+    "progression": "Vary service angle or add a goalkeeper.",
+    "safety": "Use comfortable service pace and alternate to manage repetition load."
+  },
+  {
+    "id": "SC-016",
+    "category": "Defending",
+    "title": "Defensive Shuffle",
+    "image": "016-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "2 cones",
+    "setup": "Place cones 8 feet apart. Defender starts centered.",
+    "steps": [
+      "Set a low balanced stance.",
+      "Shuffle to one cone without crossing feet.",
+      "Touch the line with the near foot.",
+      "Return to center and repeat."
+    ],
+    "cues": [
+      "Chest up",
+      "Small quick steps",
+      "Feet stay apart",
+      "Balance before speed"
+    ],
+    "progression": "Add a coach direction cue or a ball carrier.",
+    "safety": "Use level turf and stop before fatigue changes foot position."
+  },
+  {
+    "id": "SC-017",
+    "category": "Defending",
+    "title": "Close Down & Stop",
+    "image": "017-drill.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "1 ball; 4 cones",
+    "setup": "Create a 5-by-12-yard channel with an attacker at one end.",
+    "steps": [
+      "Defender closes space quickly.",
+      "Slow down two steps before the attacker.",
+      "Set a side-on balanced stance.",
+      "Hold safe distance without tackling."
+    ],
+    "cues": [
+      "Fast approach, controlled finish",
+      "Watch the ball",
+      "Do not lunge",
+      "Show one direction"
+    ],
+    "progression": "Attacker dribbles slowly while defender delays.",
+    "safety": "Begin without tackling or contact; maintain safe separation."
+  },
+  {
+    "id": "SC-018",
+    "category": "Defending",
+    "title": "Mirror Defender",
+    "image": "018-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "4 cones",
+    "setup": "Create an 8-by-8-yard box. Players face each other in separate halves.",
+    "steps": [
+      "Leader moves laterally.",
+      "Defender mirrors while staying square.",
+      "Change direction under control.",
+      "Switch roles after 20 seconds."
+    ],
+    "cues": [
+      "Match speed",
+      "Stay balanced",
+      "No crossed feet",
+      "Eyes on hips and ball area"
+    ],
+    "progression": "Give the leader a ball or allow forward and backward movement.",
+    "safety": "No body contact; keep pairs in separate boxes."
+  },
+  {
+    "id": "SC-019",
+    "category": "Defending",
+    "title": "Channel Delay",
+    "image": "019-drill.png",
+    "level": "Academy",
+    "duration": 8,
+    "players": "2+",
+    "equipment": "1 ball; 8 cones",
+    "setup": "Build a narrow 5-by-15-yard channel near a sideline.",
+    "steps": [
+      "Attacker dribbles toward the end.",
+      "Defender gets side-on and blocks the inside.",
+      "Guide the attacker toward the line.",
+      "Delay without diving into a tackle."
+    ],
+    "cues": [
+      "Protect the middle",
+      "Patience",
+      "Adjust distance",
+      "Stay goal side"
+    ],
+    "progression": "Allow a controlled tackle only after coach approval.",
+    "safety": "Keep contact limited and use adequate runout beyond the channel."
+  },
+  {
+    "id": "SC-020",
+    "category": "Defending",
+    "title": "Win & Find a Teammate",
+    "image": "020-drill.png",
+    "level": "Academy",
+    "duration": 8,
+    "players": "3+",
+    "equipment": "1 ball; 2 target cones",
+    "setup": "Set an interception lane with a teammate in a target gate.",
+    "steps": [
+      "Defender reads and intercepts the pass.",
+      "Secure the first touch.",
+      "Look up immediately.",
+      "Pass to the teammate in the target gate."
+    ],
+    "cues": [
+      "Step into the lane",
+      "First touch away from pressure",
+      "Head up",
+      "Accurate outlet pass"
+    ],
+    "progression": "Add a recovering opponent with controlled pressure.",
+    "safety": "No slide tackles; target player stays ready and clear of cones."
+  },
+  {
+    "id": "SC-021",
+    "category": "Goalkeeping",
+    "title": "Goalkeeper Set Position",
+    "image": "021-drill.png",
+    "level": "Foundations",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Ball; goal; gloves",
+    "setup": "Goalkeeper centers in an anchored goal. Coach starts 6\u20138 yards away.",
+    "steps": [
+      "Set feet shoulder-width apart.",
+      "Bend knees slightly and lean forward.",
+      "Hold hands comfortably in front.",
+      "Reset as coach moves the ball side to side."
+    ],
+    "cues": [
+      "Weight forward",
+      "Hands ready",
+      "Stay centered",
+      "Small adjustment steps"
+    ],
+    "progression": "Coach rolls easy balls after the stance is consistent.",
+    "safety": "Use properly fitted gloves and an anchored goal."
+  },
+  {
+    "id": "SC-022",
+    "category": "Goalkeeping",
+    "title": "Scoop & Secure",
+    "image": "022-drill.png",
+    "level": "Foundations",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Soft soccer balls; gloves; goal",
+    "setup": "Coach stands 5\u20137 yards away and rolls slow balls toward the goalkeeper.",
+    "steps": [
+      "Move body behind the ball.",
+      "Lower hands with fingers down.",
+      "Scoop ball into hands and forearms.",
+      "Secure to the chest and stand balanced."
+    ],
+    "cues": [
+      "Body behind ball",
+      "Hands together",
+      "Head steady",
+      "Secure before moving"
+    ],
+    "progression": "Vary rolls slightly left and right within reach.",
+    "safety": "Use gentle rolls and keep the goalmouth free of other balls."
+  },
+  {
+    "id": "SC-023",
+    "category": "Goalkeeping",
+    "title": "W Catch",
+    "image": "023-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Soft balls; gloves; goal",
+    "setup": "Coach stands 5\u20137 yards away for soft waist-to-chest-high tosses.",
+    "steps": [
+      "Set before the toss.",
+      "Track the ball into both hands.",
+      "Form a W shape behind the ball.",
+      "Absorb and secure to the chest."
+    ],
+    "cues": [
+      "Hands behind ball",
+      "Soft elbows",
+      "Eyes on ball",
+      "Secure first"
+    ],
+    "progression": "Vary toss height slightly or add one adjustment step.",
+    "safety": "Tosses remain controlled and away from the face."
+  },
+  {
+    "id": "SC-024",
+    "category": "Goalkeeping",
+    "title": "Low Dive to Mat",
+    "image": "024-drill.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "Soft ball; gloves; landing mat",
+    "setup": "Place a secured landing mat beside the goalkeeper with coach at close range.",
+    "steps": [
+      "Begin from a low set position.",
+      "Step toward the ball.",
+      "Lower along the side of the body.",
+      "Secure the ball with both hands and land on the mat."
+    ],
+    "cues": [
+      "Hands lead",
+      "Land on side, not elbow",
+      "Ball protected",
+      "Head clear"
+    ],
+    "progression": "Increase service distance slightly or alternate sides.",
+    "safety": "Qualified supervision required; mat must be secured and dives remain low."
+  },
+  {
+    "id": "SC-025",
+    "category": "Possession",
+    "title": "3v2 Keep-Away",
+    "image": "025-drill.png",
+    "level": "Academy",
+    "duration": 10,
+    "players": "5+",
+    "equipment": "1 ball; 4 cones; 3 bibs",
+    "setup": "Create a 12-by-12-yard grid with three attackers and two defenders.",
+    "steps": [
+      "Attackers spread to create passing angles.",
+      "Move the ball quickly with controlled passes.",
+      "Defenders work together to close lanes.",
+      "Change defenders after a win or set time."
+    ],
+    "cues": [
+      "Support both sides",
+      "Scan before receiving",
+      "Play away from pressure",
+      "Defenders communicate"
+    ],
+    "progression": "Limit touches or shrink the grid after success.",
+    "safety": "No slide tackles; match grid size and intensity to player age and ability."
+  }
+]

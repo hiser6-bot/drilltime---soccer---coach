@@ -1,0 +1,9 @@
+{
+  "name": "DrillTime Soccer Coach",
+  "short_name": "DrillTime Soccer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f7",
+  "theme_color": "#171c23",
+  "icons": []
+}
