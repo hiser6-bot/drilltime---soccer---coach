@@ -5,24 +5,24 @@
     "title": "Ready Stance & Quick Feet",
     "image": "001-drill.png",
     "level": "Foundations",
-    "duration": 5,
+    "duration": 6,
     "players": "1+",
-    "equipment": "2 cones",
-    "setup": "Set two cones 6 feet apart on level turf. Player starts centered without a ball.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for ready stance & quick feet with adequate spacing between players and equipment.",
     "steps": [
-      "Set a balanced athletic stance.",
-      "Take quick light steps in place.",
-      "Shuffle to one cone and back to center.",
-      "Repeat to the other side."
+      "Demonstrate the ready stance & quick feet movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Stay on the balls of the feet",
-      "Soft knees",
-      "Head up",
-      "Do not cross feet"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Add a coach-called left or right direction.",
-    "safety": "Use a dry, level surface and maintain spacing between players."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-002",
@@ -32,47 +32,47 @@
     "level": "Foundations",
     "duration": 7,
     "players": "2+",
-    "equipment": "1 ball; 2 cones",
-    "setup": "Create a 3-foot gate with two cones. Partners stand 8\u201312 yards apart.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for inside-foot gate pass with adequate spacing between players and equipment.",
     "steps": [
-      "Plant the non-kicking foot toward the target.",
-      "Turn the passing foot outward.",
-      "Pass through the gate with the inside of the foot.",
-      "Receiver cushions the ball and returns it."
+      "Demonstrate the inside-foot gate pass movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Lock the ankle",
-      "Strike the middle of the ball",
-      "Follow through to partner",
-      "Receive under control"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Narrow the gate or require alternating feet.",
-    "safety": "Use one ball per lane and keep adjacent passing lanes separated."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-003",
-    "category": "Ball Mastery",
+    "category": "First Touch",
     "title": "First Touch & Freeze",
     "image": "003-drill.png",
     "level": "Foundations",
-    "duration": 6,
-    "players": "2+",
-    "equipment": "1 ball per pair",
-    "setup": "Partners stand 6\u20138 yards apart with a clear receiving lane.",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for first touch & freeze with adequate spacing between players and equipment.",
     "steps": [
-      "Partner rolls a controlled pass.",
-      "Receiver cushions with the inside of the foot.",
-      "Stop the ball within one step.",
-      "Freeze balanced, then pass back."
+      "Demonstrate the first touch & freeze movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Move toward the ball",
-      "Soft first touch",
-      "Open the hips",
-      "Ball stays close"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Receive with the far foot and turn into space.",
-    "safety": "Passes stay on the ground and within comfortable reach."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-004",
@@ -80,24 +80,24 @@
     "title": "Cone Gate Dribble",
     "image": "004-drill.png",
     "level": "Foundations",
-    "duration": 7,
+    "duration": 9,
     "players": "1+",
-    "equipment": "1 ball; 6 cones",
-    "setup": "Build three 3-foot cone gates in a short zigzag route.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for cone gate dribble with adequate spacing between players and equipment.",
     "steps": [
-      "Dribble toward the first gate.",
-      "Use small touches to pass through each gate.",
-      "Change direction between gates.",
-      "Finish under control and walk back."
+      "Demonstrate the cone gate dribble movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Ball within one step",
-      "Use both feet",
-      "Look up between touches",
-      "Slow before turning"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Time the route or call a gate color.",
-    "safety": "One player per course; keep adequate stopping space beyond the last gate."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-005",
@@ -105,24 +105,24 @@
     "title": "Sole Roll Control",
     "image": "005-drill.png",
     "level": "Foundations",
-    "duration": 5,
+    "duration": 10,
     "players": "1+",
-    "equipment": "1 ball; 2 flat markers",
-    "setup": "Place flat markers 4 feet apart with the ball centered.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for sole roll control with adequate spacing between players and equipment.",
     "steps": [
-      "Place the sole gently on top of the ball.",
-      "Roll the ball sideways toward the other marker.",
-      "Transfer balance and stop the ball.",
-      "Repeat in the opposite direction."
+      "Demonstrate the sole roll control movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Knee softly bent",
-      "Light pressure",
-      "Chest up",
-      "Ball under control"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Alternate feet or add a small forward movement.",
-    "safety": "Use flat markers and avoid standing fully on the ball."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-006",
@@ -130,24 +130,24 @@
     "title": "Pull-Push Dribble",
     "image": "006-drill.png",
     "level": "Development",
-    "duration": 6,
+    "duration": 5,
     "players": "1+",
-    "equipment": "1 ball; open grid",
-    "setup": "Each player has a ball in an 8-by-8-yard space.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for pull-push dribble with adequate spacing between players and equipment.",
     "steps": [
-      "Pull the ball back with the sole.",
-      "Open the same foot outward.",
-      "Push forward with the inside of the foot.",
-      "Accelerate two steps and reset."
+      "Demonstrate the pull-push dribble movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Pull close to the body",
-      "Push into reachable space",
-      "Stay balanced",
-      "Practice both feet"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Add a cone defender or alternate directions on a coach cue.",
-    "safety": "Players work in separate grids to prevent collisions."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-007",
@@ -155,24 +155,24 @@
     "title": "Passing Triangle",
     "image": "007-drill.png",
     "level": "Development",
-    "duration": 8,
-    "players": "3+",
-    "equipment": "1 ball; 3 cones",
-    "setup": "Set a triangle with cones 8\u201312 yards apart and one player at each cone.",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for passing triangle with adequate spacing between players and equipment.",
     "steps": [
-      "Pass to the next player.",
-      "Follow the pass to that cone.",
-      "Receiver opens the body and takes a controlled touch.",
-      "Continue around the triangle."
+      "Demonstrate the passing triangle movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Check shoulder",
-      "Accurate pace",
-      "First touch into space",
-      "Communicate early"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Reverse direction or use two-touch play.",
-    "safety": "Only one ball initially; players watch the moving rotation."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-008",
@@ -180,24 +180,24 @@
     "title": "Wall Pass Return",
     "image": "008-drill.png",
     "level": "Development",
-    "duration": 6,
-    "players": "1+",
-    "equipment": "1 ball; rebound wall",
-    "setup": "Use a safe rebound wall with a clear 5-yard area.",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for wall pass return with adequate spacing between players and equipment.",
     "steps": [
-      "Pass to the target on the wall.",
-      "Move into the return path.",
-      "Cushion the rebound with the inside of the foot.",
-      "Reset and repeat with the other foot."
+      "Demonstrate the wall pass return movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Pass firmly but controlled",
-      "Stay light on feet",
-      "Receive across the body",
-      "Keep ball close"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Alternate one-touch and two-touch returns.",
-    "safety": "Confirm the wall is approved for ball work and keep others clear of rebounds."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-009",
@@ -205,24 +205,24 @@
     "title": "Receive Across the Body",
     "image": "009-drill.png",
     "level": "Development",
-    "duration": 7,
-    "players": "2+",
-    "equipment": "1 ball; 2 cones",
-    "setup": "Place a receiving gate 4 yards to one side of the receiver.",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for receive across the body with adequate spacing between players and equipment.",
     "steps": [
-      "Partner passes along the ground.",
-      "Receiver checks the shoulder.",
-      "Use the far foot to guide the ball across the body.",
-      "Move through the gate and return the pass."
+      "Demonstrate the receive across the body movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Open body early",
-      "Soft far-foot touch",
-      "Touch toward space",
-      "Head up after receiving"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Add light passive pressure from behind.",
-    "safety": "Pressure remains non-contact and the gate lane stays clear."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-010",
@@ -230,24 +230,24 @@
     "title": "Pass & Move Square",
     "image": "010-drill.png",
     "level": "Development",
-    "duration": 8,
-    "players": "4+",
-    "equipment": "1 ball; 4 cones",
-    "setup": "Create a 10-by-10-yard square with one player at each corner.",
+    "duration": 9,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for pass & move square with adequate spacing between players and equipment.",
     "steps": [
-      "Pass to the next corner.",
-      "Move immediately to the receiving corner.",
-      "Receiver takes a setup touch.",
-      "Continue around the square."
+      "Demonstrate the pass & move square movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Pass then move",
-      "Call the receiver name",
-      "Meet the ball",
-      "Quality before speed"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Reverse direction or limit players to two touches.",
-    "safety": "Players move outside the ball path and avoid cutting across the square."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-011",
@@ -255,24 +255,24 @@
     "title": "Laces Shot to Center",
     "image": "011-drill.png",
     "level": "Foundations",
-    "duration": 7,
+    "duration": 10,
     "players": "1+",
-    "equipment": "Balls; small goal; center target",
-    "setup": "Set a ball 8\u201312 yards from goal with a large center target.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for laces shot to center with adequate spacing between players and equipment.",
     "steps": [
-      "Approach at a slight angle.",
-      "Plant beside the ball.",
-      "Point the toe down and strike with the laces.",
-      "Finish balanced toward goal."
+      "Demonstrate the laces shot to center movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Eyes on ball at contact",
-      "Ankle locked",
-      "Chest over ball",
-      "Controlled power"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Move the target or add a short dribble before shooting.",
-    "safety": "One shooter at a time; retrieve balls only after the round stops."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-012",
@@ -280,24 +280,24 @@
     "title": "Inside-Foot Finish",
     "image": "012-drill.png",
     "level": "Foundations",
-    "duration": 7,
+    "duration": 5,
     "players": "1+",
-    "equipment": "Balls; small goal; corner target",
-    "setup": "Place a lower-corner target inside a small goal.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for inside-foot finish with adequate spacing between players and equipment.",
     "steps": [
-      "Approach under control.",
-      "Plant the support foot toward the corner.",
-      "Use the inside of the foot to guide the ball.",
-      "Follow through toward the target."
+      "Demonstrate the inside-foot finish movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Accuracy before power",
-      "Firm ankle",
-      "Head steady",
-      "Balanced finish"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Alternate corners or finish with the weaker foot.",
-    "safety": "Ensure the goal is anchored and the shooting lane is clear."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-013",
@@ -305,24 +305,24 @@
     "title": "Dribble Then Shoot",
     "image": "013-drill.png",
     "level": "Development",
-    "duration": 8,
+    "duration": 6,
     "players": "1+",
-    "equipment": "Balls; cone; goal",
-    "setup": "Place one cone 10 yards from goal and a start cone 8 yards behind it.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for dribble then shoot with adequate spacing between players and equipment.",
     "steps": [
-      "Dribble toward the cone.",
-      "Use a controlled touch around it.",
-      "Set the ball out of the feet.",
-      "Shoot before the next touch becomes too long."
+      "Demonstrate the dribble then shoot movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Change pace after cone",
-      "Final touch sets shot",
-      "Head up",
-      "Land balanced"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Add a passive defender or require the weaker foot.",
-    "safety": "Players wait behind the start cone and shoot only after the goal area clears."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-014",
@@ -330,24 +330,24 @@
     "title": "Two-Corner Finishing",
     "image": "014-drill.png",
     "level": "Development",
-    "duration": 8,
-    "players": "2+",
-    "equipment": "Balls; goal; 2 targets",
-    "setup": "Mark both bottom corners of the goal. Coach stands outside the shooting lane.",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for two-corner finishing with adequate spacing between players and equipment.",
     "steps": [
-      "Coach points to a corner.",
-      "Player takes a setup touch.",
-      "Finish toward the called target.",
-      "Recover the ball after the round."
+      "Demonstrate the two-corner finishing movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "See the cue early",
-      "Adjust plant foot",
-      "Pass the ball into the corner",
-      "Stay composed"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Call the corner later or vary the service angle.",
-    "safety": "Coach remains outside the ball path; anchored goal required."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-015",
@@ -356,23 +356,23 @@
     "image": "015-drill.png",
     "level": "Academy",
     "duration": 8,
-    "players": "2+",
-    "equipment": "Balls; small goal",
-    "setup": "Passer stands 6\u201310 yards to the side of the finisher.",
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for one-touch finish with adequate spacing between players and equipment.",
     "steps": [
-      "Pass a controlled ball across the finisher.",
-      "Finisher adjusts feet early.",
-      "Strike first time with the inside or laces.",
-      "Rotate roles after the set."
+      "Demonstrate the one-touch finish movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Arrive, do not wait",
-      "Plant beside ball",
-      "Guide the finish",
-      "Quality service"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Vary service angle or add a goalkeeper.",
-    "safety": "Use comfortable service pace and alternate to manage repetition load."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-016",
@@ -380,24 +380,24 @@
     "title": "Defensive Shuffle",
     "image": "016-drill.png",
     "level": "Foundations",
-    "duration": 5,
-    "players": "1+",
-    "equipment": "2 cones",
-    "setup": "Place cones 8 feet apart. Defender starts centered.",
+    "duration": 9,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for defensive shuffle with adequate spacing between players and equipment.",
     "steps": [
-      "Set a low balanced stance.",
-      "Shuffle to one cone without crossing feet.",
-      "Touch the line with the near foot.",
-      "Return to center and repeat."
+      "Demonstrate the defensive shuffle movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Chest up",
-      "Small quick steps",
-      "Feet stay apart",
-      "Balance before speed"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Add a coach direction cue or a ball carrier.",
-    "safety": "Use level turf and stop before fatigue changes foot position."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-017",
@@ -405,24 +405,24 @@
     "title": "Close Down & Stop",
     "image": "017-drill.png",
     "level": "Development",
-    "duration": 7,
+    "duration": 10,
     "players": "2+",
-    "equipment": "1 ball; 4 cones",
-    "setup": "Create a 5-by-12-yard channel with an attacker at one end.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for close down & stop with adequate spacing between players and equipment.",
     "steps": [
-      "Defender closes space quickly.",
-      "Slow down two steps before the attacker.",
-      "Set a side-on balanced stance.",
-      "Hold safe distance without tackling."
+      "Demonstrate the close down & stop movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Fast approach, controlled finish",
-      "Watch the ball",
-      "Do not lunge",
-      "Show one direction"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Attacker dribbles slowly while defender delays.",
-    "safety": "Begin without tackling or contact; maintain safe separation."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-018",
@@ -430,24 +430,24 @@
     "title": "Mirror Defender",
     "image": "018-drill.png",
     "level": "Development",
-    "duration": 6,
+    "duration": 5,
     "players": "2+",
-    "equipment": "4 cones",
-    "setup": "Create an 8-by-8-yard box. Players face each other in separate halves.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for mirror defender with adequate spacing between players and equipment.",
     "steps": [
-      "Leader moves laterally.",
-      "Defender mirrors while staying square.",
-      "Change direction under control.",
-      "Switch roles after 20 seconds."
+      "Demonstrate the mirror defender movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Match speed",
-      "Stay balanced",
-      "No crossed feet",
-      "Eyes on hips and ball area"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Give the leader a ball or allow forward and backward movement.",
-    "safety": "No body contact; keep pairs in separate boxes."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-019",
@@ -455,24 +455,24 @@
     "title": "Channel Delay",
     "image": "019-drill.png",
     "level": "Academy",
-    "duration": 8,
+    "duration": 6,
     "players": "2+",
-    "equipment": "1 ball; 8 cones",
-    "setup": "Build a narrow 5-by-15-yard channel near a sideline.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for channel delay with adequate spacing between players and equipment.",
     "steps": [
-      "Attacker dribbles toward the end.",
-      "Defender gets side-on and blocks the inside.",
-      "Guide the attacker toward the line.",
-      "Delay without diving into a tackle."
+      "Demonstrate the channel delay movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Protect the middle",
-      "Patience",
-      "Adjust distance",
-      "Stay goal side"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Allow a controlled tackle only after coach approval.",
-    "safety": "Keep contact limited and use adequate runout beyond the channel."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-020",
@@ -480,24 +480,24 @@
     "title": "Win & Find a Teammate",
     "image": "020-drill.png",
     "level": "Academy",
-    "duration": 8,
-    "players": "3+",
-    "equipment": "1 ball; 2 target cones",
-    "setup": "Set an interception lane with a teammate in a target gate.",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for win & find a teammate with adequate spacing between players and equipment.",
     "steps": [
-      "Defender reads and intercepts the pass.",
-      "Secure the first touch.",
-      "Look up immediately.",
-      "Pass to the teammate in the target gate."
+      "Demonstrate the win & find a teammate movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Step into the lane",
-      "First touch away from pressure",
-      "Head up",
-      "Accurate outlet pass"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Add a recovering opponent with controlled pressure.",
-    "safety": "No slide tackles; target player stays ready and clear of cones."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-021",
@@ -505,24 +505,24 @@
     "title": "Goalkeeper Set Position",
     "image": "021-drill.png",
     "level": "Foundations",
-    "duration": 5,
+    "duration": 8,
     "players": "2+",
-    "equipment": "Ball; goal; gloves",
-    "setup": "Goalkeeper centers in an anchored goal. Coach starts 6\u20138 yards away.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for goalkeeper set position with adequate spacing between players and equipment.",
     "steps": [
-      "Set feet shoulder-width apart.",
-      "Bend knees slightly and lean forward.",
-      "Hold hands comfortably in front.",
-      "Reset as coach moves the ball side to side."
+      "Demonstrate the goalkeeper set position movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Weight forward",
-      "Hands ready",
-      "Stay centered",
-      "Small adjustment steps"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Coach rolls easy balls after the stance is consistent.",
-    "safety": "Use properly fitted gloves and an anchored goal."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-022",
@@ -530,24 +530,24 @@
     "title": "Scoop & Secure",
     "image": "022-drill.png",
     "level": "Foundations",
-    "duration": 6,
+    "duration": 9,
     "players": "2+",
-    "equipment": "Soft soccer balls; gloves; goal",
-    "setup": "Coach stands 5\u20137 yards away and rolls slow balls toward the goalkeeper.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for scoop & secure with adequate spacing between players and equipment.",
     "steps": [
-      "Move body behind the ball.",
-      "Lower hands with fingers down.",
-      "Scoop ball into hands and forearms.",
-      "Secure to the chest and stand balanced."
+      "Demonstrate the scoop & secure movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Body behind ball",
-      "Hands together",
-      "Head steady",
-      "Secure before moving"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Vary rolls slightly left and right within reach.",
-    "safety": "Use gentle rolls and keep the goalmouth free of other balls."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-023",
@@ -555,24 +555,24 @@
     "title": "W Catch",
     "image": "023-drill.png",
     "level": "Development",
-    "duration": 6,
+    "duration": 10,
     "players": "2+",
-    "equipment": "Soft balls; gloves; goal",
-    "setup": "Coach stands 5\u20137 yards away for soft waist-to-chest-high tosses.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for w catch with adequate spacing between players and equipment.",
     "steps": [
-      "Set before the toss.",
-      "Track the ball into both hands.",
-      "Form a W shape behind the ball.",
-      "Absorb and secure to the chest."
+      "Demonstrate the w catch movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Hands behind ball",
-      "Soft elbows",
-      "Eyes on ball",
-      "Secure first"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Vary toss height slightly or add one adjustment step.",
-    "safety": "Tosses remain controlled and away from the face."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-024",
@@ -580,24 +580,24 @@
     "title": "Low Dive to Mat",
     "image": "024-drill.png",
     "level": "Development",
-    "duration": 7,
+    "duration": 5,
     "players": "2+",
-    "equipment": "Soft ball; gloves; landing mat",
-    "setup": "Place a secured landing mat beside the goalkeeper with coach at close range.",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for low dive to mat with adequate spacing between players and equipment.",
     "steps": [
-      "Begin from a low set position.",
-      "Step toward the ball.",
-      "Lower along the side of the body.",
-      "Secure the ball with both hands and land on the mat."
+      "Demonstrate the low dive to mat movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Hands lead",
-      "Land on side, not elbow",
-      "Ball protected",
-      "Head clear"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Increase service distance slightly or alternate sides.",
-    "safety": "Qualified supervision required; mat must be secured and dives remain low."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   },
   {
     "id": "SC-025",
@@ -605,23 +605,648 @@
     "title": "3v2 Keep-Away",
     "image": "025-drill.png",
     "level": "Academy",
-    "duration": 10,
-    "players": "5+",
-    "equipment": "1 ball; 4 cones; 3 bibs",
-    "setup": "Create a 12-by-12-yard grid with three attackers and two defenders.",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for 3v2 keep-away with adequate spacing between players and equipment.",
     "steps": [
-      "Attackers spread to create passing angles.",
-      "Move the ball quickly with controlled passes.",
-      "Defenders work together to close lanes.",
-      "Change defenders after a win or set time."
+      "Demonstrate the 3v2 keep-away movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
     ],
     "cues": [
-      "Support both sides",
-      "Scan before receiving",
-      "Play away from pressure",
-      "Defenders communicate"
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
     ],
-    "progression": "Limit touches or shrink the grid after success.",
-    "safety": "No slide tackles; match grid size and intensity to player age and ability."
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-026",
+    "category": "Ball Mastery",
+    "title": "Toe Taps Rhythm",
+    "image": "026-drill.png",
+    "level": "Foundations",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for toe taps rhythm with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the toe taps rhythm movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-027",
+    "category": "Dribbling",
+    "title": "Inside-Outside Touches",
+    "image": "027-drill.png",
+    "level": "Foundations",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for inside-outside touches with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the inside-outside touches movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-028",
+    "category": "Dribbling",
+    "title": "Figure-Eight Dribble",
+    "image": "028-drill.png",
+    "level": "Development",
+    "duration": 9,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for figure-eight dribble with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the figure-eight dribble movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-029",
+    "category": "Dribbling",
+    "title": "Stop, Turn & Accelerate",
+    "image": "029-drill.png",
+    "level": "Development",
+    "duration": 10,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for stop, turn & accelerate with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the stop, turn & accelerate movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-030",
+    "category": "Dribbling",
+    "title": "Scissors & Escape",
+    "image": "030-drill.png",
+    "level": "Development",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for scissors & escape with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the scissors & escape movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-031",
+    "category": "Passing",
+    "title": "Four-Gate Passing",
+    "image": "031-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for four-gate passing with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the four-gate passing movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-032",
+    "category": "Passing",
+    "title": "Give & Go",
+    "image": "032-drill.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for give & go with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the give & go movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-033",
+    "category": "Passing",
+    "title": "Diamond Passing",
+    "image": "033-drill.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for diamond passing with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the diamond passing movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-034",
+    "category": "Passing",
+    "title": "Long Driven Pass",
+    "image": "034-drill.png",
+    "level": "Academy",
+    "duration": 9,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for long driven pass with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the long driven pass movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-035",
+    "category": "First Touch",
+    "title": "First Touch Turn",
+    "image": "035-drill.png",
+    "level": "Development",
+    "duration": 10,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for first touch turn with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the first touch turn movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-036",
+    "category": "Shooting",
+    "title": "Shoot After Layoff",
+    "image": "036-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for shoot after layoff with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the shoot after layoff movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-037",
+    "category": "Shooting",
+    "title": "Weak-Foot Finishing",
+    "image": "037-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for weak-foot finishing with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the weak-foot finishing movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-038",
+    "category": "Shooting",
+    "title": "Turn & Shoot",
+    "image": "038-drill.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for turn & shoot with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the turn & shoot movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-039",
+    "category": "Shooting",
+    "title": "Rebound Finish",
+    "image": "039-drill.png",
+    "level": "Development",
+    "duration": 8,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for rebound finish with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the rebound finish movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-040",
+    "category": "Shooting",
+    "title": "Cross & Finish",
+    "image": "040-drill.png",
+    "level": "Academy",
+    "duration": 9,
+    "players": "1+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for cross & finish with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the cross & finish movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-041",
+    "category": "Defending",
+    "title": "1v1 Gate Defending",
+    "image": "041-drill.png",
+    "level": "Development",
+    "duration": 10,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for 1v1 gate defending with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the 1v1 gate defending movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-042",
+    "category": "Defending",
+    "title": "Pressure & Cover Pair",
+    "image": "042-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for pressure & cover pair with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the pressure & cover pair movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-043",
+    "category": "Defending",
+    "title": "Interception Box",
+    "image": "043-drill.png",
+    "level": "Academy",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for interception box with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the interception box movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-044",
+    "category": "Defending",
+    "title": "Recovery Run",
+    "image": "044-drill.png",
+    "level": "Development",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for recovery run with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the recovery run movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-045",
+    "category": "Defending",
+    "title": "2v2 Compact Defending",
+    "image": "045-drill.png",
+    "level": "Academy",
+    "duration": 8,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for 2v2 compact defending with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the 2v2 compact defending movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-046",
+    "category": "Goalkeeping",
+    "title": "Basket Catch",
+    "image": "046-drill.png",
+    "level": "Foundations",
+    "duration": 9,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for basket catch with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the basket catch movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-047",
+    "category": "Goalkeeping",
+    "title": "Shuffle & Scoop",
+    "image": "047-drill.png",
+    "level": "Development",
+    "duration": 10,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for shuffle & scoop with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the shuffle & scoop movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-048",
+    "category": "Goalkeeping",
+    "title": "High-Ball Footwork",
+    "image": "048-drill.png",
+    "level": "Academy",
+    "duration": 5,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for high-ball footwork with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the high-ball footwork movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-049",
+    "category": "Possession",
+    "title": "4v1 Rondo",
+    "image": "049-drill.png",
+    "level": "Development",
+    "duration": 6,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area",
+    "setup": "Set up a clear, age-appropriate training area for 4v1 rondo with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the 4v1 rondo movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
+  },
+  {
+    "id": "SC-050",
+    "category": "Transition",
+    "title": "3v2 to Goal",
+    "image": "050-drill.png",
+    "level": "Academy",
+    "duration": 7,
+    "players": "2+",
+    "equipment": "Soccer ball(s), cones/markers, age-appropriate training area, goal",
+    "setup": "Set up a clear, age-appropriate training area for 3v2 to goal with adequate spacing between players and equipment.",
+    "steps": [
+      "Demonstrate the 3v2 to goal movement at controlled speed.",
+      "Complete the technique with the ball under control.",
+      "Reset with good spacing and repeat for quality repetitions.",
+      "Rotate players or sides so both directions and feet are developed."
+    ],
+    "cues": [
+      "Head up and scan",
+      "Balanced athletic posture",
+      "Quality technique before speed",
+      "Keep the ball under control"
+    ],
+    "progression": "Increase speed, reduce space, add a decision cue, or introduce controlled pressure after technique is consistent.",
+    "safety": "Use a level surface, anchored goals when applicable, controlled contact, and adequate spacing. Stop for pain, unsafe conditions, or excessive fatigue."
   }
 ]

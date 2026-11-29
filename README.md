@@ -1,3 +1,2 @@
-## DrillTime Soccer Coach v1.0
-
-25 illustrated soccer drills with setup, instructions, coaching keys, progression, safety guidance, drill timer, favorites, and Practice Builder. Upload all files to the same GitHub repository folder.
+## DrillTime Soccer Coach v2.0
+50 illustrated soccer drills. Includes detail screens, timer, favorites and Practice Builder. Upload all files in this ZIP to the same GitHub repository folder.
